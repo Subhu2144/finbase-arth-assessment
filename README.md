@@ -15,11 +15,17 @@ flowchart LR
 ```
 
 ## Evaluation
-Run `python evaluate.py`. `evaluation.json` contains actual offline results, including document-level source checks and simple expected substring checks. These are proxies, not human-verified answer correctness or full chunk-level precision/recall. Known errors are retained. Follow-up handling is heuristic. Tables are extracted as text; verify column alignment manually. Unsupported-query safeguards are limited and not production-grade. No browser or public deployment validation has been performed.
+Run `python evaluate.py`. `evaluation.json` contains actual offline results, including document-level source checks and simple expected substring checks. These are proxies, not human-verified answer correctness or full chunk-level precision/recall. Targeted tests were tuned and rerun. Follow-up handling is heuristic. Tables are extracted as text; verify column alignment manually. Unsupported-query safeguards are limited and not production-grade. The deployed browser UI was tested with UPI PIN reset, Neo cashback and an unsupported weather question.
 
 ## Deployment
-A Render blueprint is included; check free plan availability and upload rights for supplied PDFs before making a repository or app public. Create a GitHub repository, push this directory, and connect it to a Python web service using the blueprint or equivalent settings. Set the Gemini key privately if available. Test the public URL and `/docs`. Do not commit secrets. Public URL and video are not yet created.
+A Render blueprint is included; check free plan availability and upload rights for supplied PDFs before making a repository or app public. Create a GitHub repository, push this directory, and connect it to a Python web service using the blueprint or equivalent settings. Set the Gemini key privately if available. Test the public URL and `/docs`. Do not commit secrets. Live application: https://finbase-arth-assessment.onrender.com/
+
+API docs: https://finbase-arth-assessment.onrender.com/docs
+
+Explanation video (under 5 minutes, synthesized narration, actual browser screenshots): https://finbase-arth-assessment.onrender.com/sources/FinBase_ARTH_Explanation.mp4
+
+The repository is public with the candidate’s authorization for assessment review. Video hosting is through the same free web service, so cold starts are possible.
 
 ### Verified local checks
 Run `pip install -r requirements-dev.txt` then `python -m unittest -v test_app`.
-The six API smoke tests passed, as recorded in test_results.txt. The nine targeted evaluation cases achieved 9/9 source-or-abstention checks and 6/6 expected answer substring checks after tuning. These are in-sample checks, not an independent benchmark. The exact supplied six PDFs were compared byte-for-byte with the original assignment archive. No LLM key or public hosting was available for these checks.
+The six API smoke tests passed, as recorded in test_results.txt. The nine targeted evaluation cases achieved 9/9 source-or-abstention checks and 6/6 expected answer substring checks after tuning. These are in-sample checks, not an independent benchmark. The exact supplied six PDFs were compared byte-for-byte with the original assignment archive. No LLM API key was used for these offline checks. Public browser tests were subsequently verified in extractive mode.
