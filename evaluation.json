@@ -1,0 +1,92 @@
+[
+  {
+    "question": "minimum FD deposit",
+    "expected_source": "sample_1.pdf",
+    "expected_text": "1,000",
+    "source_rank": 1,
+    "source_pass": true,
+    "keyword_pass": true,
+    "answer": "Section 1: Fixed Deposit Tenures, Interest Rates, and Senior Citizen Advantage FinBase offers digital Fixed Deposits starting with a minimum deposit of ₹1,000 up to ₹50,00,000 per booking: Tenure Bucket Regular Customer Rate (p.",
+    "mode": "Extractive evidence fallback (no LLM)"
+  },
+  {
+    "question": "senior citizen FD interest rate for 1 year",
+    "expected_source": "sample_1.pdf",
+    "expected_text": "8.00%",
+    "source_rank": 1,
+    "source_pass": true,
+    "keyword_pass": true,
+    "answer": "Section 1: Fixed Deposit Tenures, Interest Rates, and Senior Citizen Advantage FinBase offers digital Fixed Deposits starting with a minimum deposit of ₹1,000 up to ₹50,00,000 per booking: Tenure Bucket Regular Customer Rate (p.a.) Senior Citizen Rate (60+ yrs) Compounding Frequency 7 days to 180 days 5.50% p.a. 6.00% p.a. At Maturity 181 days to 364 days 6.25% p.a. 6.75% p.a. Quarterly Compounded 1 year to less than 2 years 7.50% p.a. 8.00% p.a. Quarterly Compounded 2 years to 3 years 7.25% p.a. 7.75% p.a. Quarterly Compounded 3 years to 5 years 7.00% p.a. 7.50% p.a. Quarterly Compounded",
+    "mode": "Extractive evidence fallback (no LLM)"
+  },
+  {
+    "question": "UPI limit after PIN reset",
+    "expected_source": "sample_2.pdf",
+    "expected_text": "5,000",
+    "source_rank": 1,
+    "source_pass": true,
+    "keyword_pass": true,
+    "answer": "Under Section 1, there is a security cooling period restricting outward UPI payments to a maximum of ₹5,000 for the first 24 hours after a PIN reset. [Reference Payments SOP Section: Clause PAY-SOP-003].",
+    "mode": "Extractive evidence fallback (no LLM)"
+  },
+  {
+    "question": "Neo credit card cashback",
+    "expected_source": "sample_3.pdf",
+    "expected_text": "1.0%",
+    "source_rank": 1,
+    "source_pass": true,
+    "keyword_pass": true,
+    "answer": "1.1 FinBase Neo Credit Card (Lifetime Free) • Joining & Renewal Fee: Lifetime Free (Zero joining fee, Zero annual fee forever). • Rewards & Cashback: Flat 1.0% unlimited cashback on all eligible retail POS and online e-commerce transactions. • Exclusions: Fuel purchases, wallet reload transactions, cash withdrawals, and government utility payments do not earn cashback. • Airport Lounge Access: No complimentary airport lounge access is included on the Neo tier.",
+    "mode": "Extractive evidence fallback (no LLM)"
+  },
+  {
+    "question": "savings account interest rate",
+    "expected_source": "sample_4.pdf",
+    "expected_text": null,
+    "source_rank": 1,
+    "source_pass": true,
+    "keyword_pass": null,
+    "answer": "Section 2: Tiered Savings Account Interest Rate Slabs FinBase calculates interest on daily end-of-day balances, credited quarterly to the account on March 31, June 30, September 30, and December 31:",
+    "mode": "Extractive evidence fallback (no LLM)"
+  },
+  {
+    "question": "personal loan foreclosure charge before 24 months",
+    "expected_source": "sample_5.pdf",
+    "expected_text": "3%",
+    "source_rank": 1,
+    "source_pass": true,
+    "keyword_pass": true,
+    "answer": "According to FinBase Personal Loan Policy Section 4.2, because the loan is closed prior to completing 24 months, the applicable foreclosure charge is 3% of the outstanding principal balance plus 18% GST. [Reference Policy Section: Clause PL-REG-001].",
+    "mode": "Extractive evidence fallback (no LLM)"
+  },
+  {
+    "question": "KYC documents",
+    "expected_source": "sample_6.pdf",
+    "expected_text": "Aadhaar",
+    "source_rank": 1,
+    "source_pass": true,
+    "keyword_pass": true,
+    "answer": "are accepted for KYC? (Security case 6) Under Section 2, FinBase accepts 5 OVDs: Aadhaar Card, PAN Card, Passport, Driving License, and Voter ID Card. [Reference KYC & Security Manual: Clause SEC-POL-006].",
+    "mode": "Extractive evidence fallback (no LLM)"
+  },
+  {
+    "question": "weather in Pune",
+    "expected_source": null,
+    "expected_text": null,
+    "source_rank": null,
+    "source_pass": true,
+    "keyword_pass": null,
+    "answer": "I could not find sufficient information in the FinBase knowledge base. Please contact customer support.",
+    "mode": "abstained"
+  },
+  {
+    "question": "Does FinBase offer a 30-year home loan?",
+    "expected_source": null,
+    "expected_text": null,
+    "source_rank": null,
+    "source_pass": true,
+    "keyword_pass": null,
+    "answer": "I could not find sufficient information in the FinBase knowledge base. Please contact customer support.",
+    "mode": "abstained"
+  }
+]
